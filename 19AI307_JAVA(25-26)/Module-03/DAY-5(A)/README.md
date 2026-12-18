@@ -20,9 +20,11 @@ To write a Java program that demonstrates the use of an Inner Class and how it c
 
 ## PROGRAM:
 /*
+```
 Program to implement a InnerClass using Java
 Developed by: SHAKTHIVEL V
 RegisterNumber: 212224240149
+```
 */
 ## SOURCE CODE:
 ```
