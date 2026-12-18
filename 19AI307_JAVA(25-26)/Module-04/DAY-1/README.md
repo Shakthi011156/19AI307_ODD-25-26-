@@ -29,8 +29,8 @@ To write a Java program that demonstrates a NullPointerException when calling .t
  ```
 /*
 Program to implement a Exception Handling using Java
-Developed by: JABEZ S
-RegisterNumber: 212223040070
+Developed by: SHAKTHIVEL V
+RegisterNumber: 212224240149
 */
 ```
 
